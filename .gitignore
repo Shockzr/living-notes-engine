@@ -1,0 +1,4 @@
+.env
+knowledge_base.db
+venv/
+__pycache__/
